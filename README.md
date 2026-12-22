@@ -121,3 +121,20 @@ console.log(highVolumeNodes);
 ]
 */
 ```
+
+## Exchange SDKs
+
+Real-time WebSocket trade feeds and REST backfill in this service are powered by [Siebly](https://siebly.io/) TypeScript SDKs ([siebly.com](https://siebly.com/) | [docs.siebly.com](https://docs.siebly.com/)):
+
+- **Used directly in this service:**
+  - [`binance`](https://github.com/sieblyio/binance) ([npm](https://www.npmjs.com/package/binance) | [Docs](https://docs.siebly.com/binance/))
+  - [`bybit-api`](https://github.com/sieblyio/bybit-api) ([npm](https://www.npmjs.com/package/bybit-api) | [Docs](https://docs.siebly.com/bybit/))
+  - [`okx-api`](https://github.com/sieblyio/okx-api) ([npm](https://www.npmjs.com/package/okx-api) | [Docs](https://docs.siebly.com/okx/))
+  - [`bitget-api`](https://github.com/sieblyio/bitget-api) ([npm](https://www.npmjs.com/package/bitget-api) | [Docs](https://docs.siebly.com/bitget/))
+  - [`gateio-api`](https://github.com/sieblyio/gateio-api) ([npm](https://www.npmjs.com/package/gateio-api) | [Docs](https://docs.siebly.com/gateio/))
+- **Other active Siebly TypeScript SDKs** (if extending this service to more venues):
+  - [`@siebly/hyperliquid-api`](https://github.com/sieblyio/hyperliquid-api) ([Docs](https://docs.siebly.com/hyperliquid/))
+  - [`kucoin-api`](https://github.com/sieblyio/kucoin-api) ([Docs](https://docs.siebly.com/kucoin/))
+  - [`coinbase-api`](https://github.com/sieblyio/coinbase-api) ([Docs](https://docs.siebly.com/coinbase/))
+  - [`@siebly/kraken-api`](https://github.com/sieblyio/kraken-api) ([Docs](https://docs.siebly.com/kraken/))
+  - [`@siebly/htx-api`](https://github.com/sieblyio/htx-api) ([Docs](https://docs.siebly.com/htx/))
